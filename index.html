@@ -1,146 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Giovanni Benedetti</title>
+    <meta charset="UTF-8" />
+    <title>Giovanni Benedetti | Machine Learning Researcher</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Giovanni Benedetti - machine learning researcher working across computer vision, scientific machine learning, and reliable AI systems."
+    />
     <link rel="icon" href="img/me_emoji.png" type="image/x-icon" />
     <link rel="stylesheet" href="css/main.bundle.css" />
     <link rel="stylesheet" href="css/portfolio.css" />
     <script src="https://kit.fontawesome.com/4e5a72c756.js"></script>
   </head>
   <body>
-    <nav
-      class="navbar is-primary"
-      role="navigation"
-      aria-label="main navigation"
-    >
-      <div class="navbar-brand">
-        <!-- Existing GitHub Button (Mobile) -->
-        <div class="navbar-item is-hidden-desktop">
-          <a
-            href="https://github.com/giovanni-br"
-            class="icon is-large has-text-light"
-          >
-            <i class="fab fa-2x fa-github"></i>
-          </a>
-        </div>
-        <!-- New Buttons for Experience, Education, and Projects (Mobile) -->
-        <div class="navbar-item is-hidden-desktop">
-          <a href="#experience" class="icon is-large has-text-light" aria-label="Experience" title="Experience">
-            <i class="fas fa-2x fa-briefcase"></i>
-            <!-- Icon for Experience -->
-          </a>
-        </div>
-        <div class="navbar-item is-hidden-desktop">
-          <a href="#education" class="icon is-large has-text-light" aria-label="Education" title="Education">
-            <i class="fas fa-2x fa-graduation-cap"></i>
-            <!-- Icon for Education -->
-          </a>
-        </div>
-        <div class="navbar-item is-hidden-desktop">
-          <a href="#publications" class="icon is-large has-text-light" aria-label="Publications" title="Publications">
-            <i class="fas fa-2x fa-book-open"></i>
-            <!-- Icon for Publications -->
-          </a>
-        </div>
-        <div class="navbar-item is-hidden-desktop">
-          <a href="#projects" class="icon is-large has-text-light" aria-label="Projects" title="Projects">
-            <i class="fas fa-2x fa-project-diagram"></i>
-            <!-- Icon for Projects -->
-          </a>
-        </div>
-      </div>
-
-      <div class="navbar-menu">
-        <div class="navbar-end">
-          <!-- Existing GitHub Button (Desktop) -->
-          <div class="navbar-item">
-            <a
-              href="https://github.com/giovanni-br"
-              class="icon is-large has-text-light"
-            >
-              <i class="fab fa-2x fa-github"></i>
-            </a>
-          </div>
-          <!-- New Buttons for Experience, Education, and Projects (Desktop) -->
-          <div class="navbar-item">
-            <a href="#experience" class="icon is-large has-text-light" aria-label="Experience" title="Experience">
-              <i class="fas fa-2x fa-briefcase"></i>
-              <!-- Icon for Experience -->
-            </a>
-          </div>
-          <div class="navbar-item">
-            <a href="#education" class="icon is-large has-text-light" aria-label="Education" title="Education">
-              <i class="fas fa-2x fa-graduation-cap"></i>
-              <!-- Icon for Education -->
-            </a>
-          </div>
-          <div class="navbar-item">
-            <a href="#publications" class="icon is-large has-text-light" aria-label="Publications" title="Publications">
-              <i class="fas fa-2x fa-book-open"></i>
-              <!-- Icon for Publications -->
-            </a>
-          </div>
-          <div class="navbar-item">
-            <a href="#writing" class="icon is-large has-text-light" aria-label="Writing" title="Writing">
-              <i class="fab fa-2x fa-medium"></i>
-            </a>
-          </div>
-          <div class="navbar-item">
-            <a href="#projects" class="icon is-large has-text-light" aria-label="Projects" title="Projects">
-              <i class="fas fa-2x fa-project-diagram"></i>
-              <!-- Icon for Projects -->
-            </a>
-          </div>
-          <!-- Existing Contact Button (Desktop) -->
-          <div class="navbar-item">
-            <a href="#contact" class="icon is-large has-text-light">
-              <i class="fas fa-2x fa-envelope"></i>
-            </a>
-          </div>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <div class="container navbar-inner">
+        <a class="navbar-brand-mark" href="#top" aria-label="Giovanni Benedetti, home">
+          <span>GB</span>
+        </a>
+        <div class="navbar-links">
+          <a href="#experience">Experience</a>
+          <a href="#publications">Research</a>
+          <a href="#projects">Projects</a>
+          <a href="#writing">Writing</a>
+          <a href="#contact" class="nav-contact">Let's talk</a>
         </div>
       </div>
     </nav>
 
-    <section class="hero is-primary">
+    <section id="top" class="hero is-primary">
       <div class="hero-body">
-        <div class="container">
-          <div class="level">
-            <div class="level-item has-text-centered">
-              <figure class="image is-128x128">
-                <img class="is-rounded" src="img/me-big.jpg" />
-              </figure>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker"><span></span> Machine Learning Researcher, Computer Vision Engineer</p>
+            <h1 class="title is-1">Giovanni<br /><span>Benedetti.</span></h1>
+            <p class="hero-summary">
+              I research machine learning methods for visual and scientific
+              problems, with an emphasis on rigorous evaluation and real-world deployment.
+            </p>
+            <div class="hero-actions">
+              <a href="#publications" class="button is-primary">Explore my research</a>
+              <a href="docs/cv.pdf" class="button is-light is-outlined" target="_blank" rel="noopener">
+                Download CV
+              </a>
             </div>
           </div>
-          <div class="columns has-text-centered">
-            <div class="column">
-              <h1 class="title is-1">Giovanni Benedetti</h1>
-              <h2 class="subtitle">
-                Data Scientist | Computer Vision Engineer
-              </h2>
-              <p>
-                <a href="docs/cv.pdf" class="icon has-text-light" target="_blank" rel="noopener">
-                  <i class="fas fa-file-pdf"></i> <strong>CV</strong>
-                </a>
-              </p>
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <img src="img/me-big.jpg" alt="Portrait of Giovanni Benedetti" />
+              <div class="portrait-accent" aria-hidden="true"></div>
             </div>
+            <p class="hero-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Paris, France</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <h1 class="title">About Me</h1>
-        <hr />
-        <p>
-          My journey has equipped me with a solid foundation in math, physics,
-          artificial intelligence, and imaging technology.
-          I am passionate about applying this diverse expertise in
-          both specialized and interdisciplinary projects that integrate these
-          fields. <b> I'm currently looking for R&D or PhD opportunities.</b>
-
-        </p>
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div>
+          <p class="section-label">01 / Research profile</p>
+          <h1 class="title">Research grounded<br />in real problems.</h1>
+        </div>
+        <div class="about-copy">
+          <p>
+            My research sits at the intersection of machine learning, computer
+            vision, mathematics, and physics. I develop and evaluate methods for
+            complex visual and scientific data, then study how those methods can
+            become efficient and reliable systems.
+          </p>
+          <div class="research-focus" aria-label="Research interests">
+            <span>Computer Vision</span>
+            <span>Scientific Machine Learning</span>
+            <span>Representation Learning</span>
+            <span>Reliable AI</span>
+          </div>
+          <p class="availability">
+            <span aria-hidden="true"></span>
+            Currently open to research engineer, R&amp;D, and applied scientist opportunities.
+          </p>
+        </div>
       </div>
     </section>
     <section id="experience" class="section">
@@ -175,14 +115,14 @@
               </p>
               <ul>
                 <li>
-                  Developed Multiple Instance Learning (MIL) models
+                  Developed multiple instance learning (MIL) models
                   to classify diseases in animal medical images (3M+ images).
                 </li>
                 <li>
                   Supported production NER/OCR pipelines and LLM-based transcript analysis for information extraction and summarization<br /><br />
                 </li>
                 <li>
-                  Deployed Fraud Detection models in production.
+                  Deployed fraud-detection models in production.
                 </li>
               </ul>
               <div class="tags">
@@ -216,21 +156,21 @@
             <div class="content">
             <p>
               Contrastive learning methods for face anti-spoofing using paired
-              <strong>RGB–NIR</strong> images, with a focus on <strong>Edge AI</strong> deployment.
+              <strong>RGB-NIR</strong> images, with a focus on <strong>Edge AI</strong> deployment.
             </p>
 
             <p>Key developments:</p>
             <ul>
               <li>
-                Designed a RGB-NIR model with patch-based cues and
+                Designed an RGB-NIR model with patch-based cues and
                 contrastive objectives.
               </li>
               <li>
-                Knowledge Distillation and model compression for efficient
+                  Applied knowledge distillation and model compression for efficient
                 deployment on edge devices.
               </li>
               <li>
-                Denoising techniques for RGB–NIR images.
+                  Developed denoising techniques for RGB-NIR images.
               </li>
             </ul>
 
@@ -238,7 +178,7 @@
               <span class="tag">PyTorch</span>
               <span class="tag">PyTorch Lightning</span>
               <span class="tag">Contrastive Learning</span>
-              <span class="tag">RGB–NIR</span>
+              <span class="tag">RGB-NIR</span>
               <span class="tag">Face Anti-Spoofing</span>
               <span class="tag">Edge AI</span>
               <span class="tag">Knowledge Distillation</span>
@@ -253,7 +193,7 @@
             <div class="media">
               <div class="media-left">
                 <figure class="image is-48x48">
-                  <img src="img/GSoC.png" alt="Placeholder image" />
+                  <img src="img/GSoC.png" alt="Google Summer of Code logo" />
                 </figure>
               </div>
               <div class="media-content">
@@ -267,25 +207,24 @@
             </div>
             <div class="content">
               <p>
-                Development of Open-Source Quantum Chemistry Software
-                (ModelHamiltonian) Contributing to ModelHamiltonian, an
-                open-source tool for generating 0, 1, and 2-electron integrals,
-                supporting research in quantum chemistry, condensed matter
-                physics, and materials science.<br /><br />
+                Contributed to ModelHamiltonian, an open-source quantum chemistry
+                tool for generating zero-, one-, and two-electron integrals used
+                in quantum chemistry, condensed-matter physics, and materials
+                science.<br /><br />
 
                 Key Contributions:
               </p>
               <ul>
                 <li>
-                  Designing user-friendly APIs for Pariser-Parr-Pople
+                  Designed user-friendly APIs for Pariser-Parr-Pople
                   approximations.
                 </li>
                 <li>
-                  Extending support for all atom types, enhancing the
+                  Extended support for all atom types, enhancing the
                   versatility of the library.
                 </li>
                 <li>
-                  Developing new models that combine occupation and spin-based
+                  Developed new models that combine occupation- and spin-based
                   Hamiltonians.
                 </li>
               </ul>
@@ -306,7 +245,7 @@
             <div class="media">
               <div class="media-left">
                 <figure class="image is-48x48">
-                  <img src="img/lapquants.jfif" alt="Placeholder image" />
+                  <img src="img/lapquants.jfif" alt="Quantum Solids Lab logo" />
                 </figure>
               </div>
               <div class="media-content">
@@ -321,21 +260,21 @@
             <div class="content">
               <p>
                 Developed an automated system for producing metallic probes with
-                nanometer precision, designed for cryogenic AFM(Atomic Force
-                Microscopy) and MFM(Magnetic Force Microscopy) <br /><br />
+                nanometer precision for cryogenic AFM (atomic force microscopy)
+                and MFM (magnetic force microscopy). <br /><br />
                 Key Contributions:
               </p>
               <ul>
                 <li>
                   Automated the electrochemical "drop-off" process using a
-                  Microcontroller-based control system.
+                  microcontroller-based control system.
                 </li>
                 <li>
                   Designed a current amplifier and comparator for precise
                   electrochemical process control.
                 </li>
                 <li>
-                  Integrated stepper motor for fine control of probe movement.
+                  Integrated a stepper motor for fine control of probe movement.
                 </li>
                 <li>
                   Improved reproducibility and precision in the fabrication of
@@ -344,8 +283,8 @@
                 </li>
               </ul>
               <div class="tags">
-                <span class="tag">c++</span>
-                <span class="tag">Embedded system</span>
+                <span class="tag">C++</span>
+                <span class="tag">Embedded Systems</span>
                 <span class="tag">Electronic Design</span>
                 <span class="tag">Image</span>
               </div>
@@ -357,7 +296,7 @@
             <div class="media">
               <div class="media-left">
                 <figure class="image is-48x48">
-                  <img src="img/gpmc.png" alt="Placeholder image" />
+                  <img src="img/gpmc.png" alt="Marketing and Consumption Research Lab logo" />
                 </figure>
               </div>
               <div class="media-content">
@@ -370,14 +309,14 @@
             </div>
             <div class="content">
               <p>
-                Improvement of prediction of energy consumption using satellite
-                nighttime data and LSTM<br /><br />
+                Improved energy consumption forecasts using nighttime satellite
+                data and LSTM models.<br /><br />
                 Key Contributions:
               </p>
               <ul>
                 <li>
                   Processed and analyzed satellite imagery data to model the
-                  relationship between night-time light and energy consumption.
+                  relationship between nighttime light and energy consumption.
                 </li>
                 <li>
                   Developed predictive models using ARIMA and LSTM techniques,
@@ -386,9 +325,9 @@
                 </li>
                 <li>
                   Demonstrated preliminary results that showed improvements in
-                  energy consumption forecasts using night-time light data.
+                  energy consumption forecasts using nighttime light data.
                 </li>
-                <li>Data extraction from Google Trends.</li>
+                <li>Extracted additional signals from Google Trends.</li>
               </ul>
               <div class="tags">
                 <span class="tag">TensorFlow</span>
@@ -405,7 +344,7 @@
             <div class="media">
               <div class="media-left">
                 <figure class="image is-48x48">
-                  <img src="img/correlated.png" alt="Placeholder image" />
+                  <img src="img/correlated.png" alt="Correlated Electrons Group logo" />
                 </figure>
               </div>
               <div class="media-content">
@@ -421,7 +360,7 @@
             </div>
             <div class="content">
               <p>
-                Optimizing Superconductivity Simulations with Bogoliubov–de
+                Optimizing Superconductivity Simulations with Bogoliubov-de
                 Gennes (BdG) and Machine Learning (ML) Methods <br /><br />
                 Key Contributions:
               </p>
@@ -429,7 +368,7 @@
                 <li>
                   Reduced computational time for solving BdG equations by
                   integrating machine learning (Random Forest) for improving
-                  initial guesses of the superconducting gap (Δ).
+                  initial guesses of the superconducting gap (delta).
                 </li>
                 <li>
                   Implemented models for one-dimensional systems with periodic
@@ -438,11 +377,11 @@
                 </li>
                 <li>
                   Achieved a twofold increase in computational speed while
-                  solving for Δ in continuous space simulations.
+                  solving for delta in continuous space simulations.
                 </li>
                 <li>
                   Discovered potential new physical behaviors for conditions
-                  where V≈t, suggesting unusual phase transitions in the bulk
+                  where V is approximately equal to t, suggesting unusual phase transitions in the bulk
                   and at the edges.
                 </li>
               </ul>
@@ -461,7 +400,7 @@
 
     <section id="publications" class="section publications-section">
       <div class="container">
-        <h1 class="title">Publications</h1>
+        <h1 class="title">Research &amp; Publications</h1>
         <hr />
         <div class="publication-list">
           <article class="publication-item">
@@ -535,7 +474,7 @@
                 href="https://medium.com/@giovannibenedettidarosa/original-rag-paper-heres-what-i-got-out-of-it-85cd25513774"
                 target="_blank"
                 rel="noopener"
-              >Original RAG Paper: Here’s What I Got Out of It</a>
+              >Original RAG Paper: Here's What I Got Out of It</a>
             </h2>
             <p class="writing-summary">
               A guided look at the original Retrieval-Augmented Generation paper, from dense passage retrieval to joint retriever-generator training.
@@ -550,8 +489,8 @@
               class="writing-link"
               target="_blank"
               rel="noopener"
-              aria-label="Read Original RAG Paper: Here’s What I Got Out of It on Medium"
-            >Read on Medium <span aria-hidden="true">&rarr;</span></a>
+              aria-label="Read Original RAG Paper: Here's What I Got Out of It on Medium"
+            >Read on Medium</a>
           </article>
 
           <article class="writing-card">
@@ -579,7 +518,7 @@
               target="_blank"
               rel="noopener"
               aria-label="Read Optimal Transport: From Monge to Kantorovich and Wasserstein Distances on Medium"
-            >Read on Medium <span aria-hidden="true">&rarr;</span></a>
+            >Read on Medium</a>
           </article>
 
           <article class="writing-card">
@@ -607,7 +546,7 @@
               target="_blank"
               rel="noopener"
               aria-label="Read Markov Decision Processes: A Formal Tool for Reinforcement Learning on Medium"
-            >Read on Medium <span aria-hidden="true">&rarr;</span></a>
+            >Read on Medium</a>
           </article>
         </div>
       </div>
@@ -682,7 +621,7 @@
                       class="modal-trigger"
                       data-target="project-7-modal"
                       src="img/anomally_detection.png"
-                      alt="Streaming Anomally Detection"
+                      alt="Streaming anomaly detection"
                     />
                   </figure>
                 </article>
@@ -690,7 +629,7 @@
               <div class="tile is-parent">
                 <article class="tile is-child notification">
                   <p class="title" style="font-size: 24px">
-                    Reinforcement Learning Preference Optimization: A DPO review
+                    Reinforcement Learning Preference Optimization: A DPO Review
                   </p>
                   <figure class="image is-4by3">
                     <img
@@ -782,10 +721,10 @@
           <div class="card-content">
             <div class="content">
               <p class="title is-4">
-                Institut Polytechnique de Paris - École Polytechnique
+                Institut Polytechnique de Paris - Ecole Polytechnique
               </p>
               <p class="subtitle is-6">
-                Master Data Science (M2) -
+                Master's in Data Science (M2) -
                 <time datetime="2024">September 2024</time> -
                 <time datetime="2025">September 2025</time>
               </p>
@@ -808,10 +747,10 @@
           <div class="card-content">
             <div class="content">
               <p class="title is-4">
-                Institut Polytechnique de Paris - Télécom Paris
+                Institut Polytechnique de Paris - Telecom Paris
               </p>
               <p class="subtitle is-6">
-                Diplôme d'ingénieur - Data Science and Image -
+                Diplome d'ingenieur - Data Science and Image -
                 <time datetime="2023">September 2023</time> -
                 <time datetime="2025">September 2025</time>
               </p>
@@ -858,7 +797,7 @@
               Engineering Physics is the application of Modern Physics to
               Engineering for technological innovations. It serves as a bridge
               between Science and traditional branches of Engineering. With a
-              broad education, a Bachelor's in Physics Engineering can work in
+              broad education, a Bachelor's in Engineering Physics can work in
               various sectors, especially in the environment, energy,
               technology, finance, medicine, logistics, and transportation.
             </div>
@@ -966,15 +905,15 @@
               superconductivity. Considering the computational complexities of
               iterative diagonalizations in a self-consistent approach, one
               might wonder: could a machine learn the patterns existing in the
-              determination of Δ and find a function f such that Δ ←
+              determination of delta and find a function f such that delta is predicted by
               f(T,V,N,Ec,etc)?<br /><br />
               The project aimed to answer this question by training a Random
-              Forest model to predict the superconducting gap Δ in a 1D system
+              Forest model to predict the superconducting gap delta in a 1D system
               with periodic and non-periodic boundary conditions. The model was
               trained on a dataset of 1000 samples, each with 10 features, and
               achieved a twofold increase in computational speed while solving
-              for Δ in continuous space simulations. The results also suggested
-              potential new physical behaviors for conditions where V≈t,
+              for delta in continuous space simulations. The results also suggested
+              potential new physical behaviors for conditions where V is approximately equal to t,
               indicating unusual phase transitions in the bulk and at the edges.
             </p>
             <div class="tags">
@@ -1022,7 +961,7 @@
               of a modern photograph? This project aimed to answer that question
               by applying neural networks to the artistic challenge of style
               transfer. Our goal was to take the stylistic elements of renowned
-              artworks, like the swirling patterns of Van Gogh’s Starry Night or
+              artworks, like the swirling patterns of Van Gogh's Starry Night or
               the fine details of the Mona Lisa, and seamlessly apply them to
               photographs, while keeping the original colors and content
               intact.<br /><br />
@@ -1036,9 +975,9 @@
             </p>
             <div class="tags">
               <span class="tag">Python</span>
-              <span class="tag">Pytorch</span>
-              <span class="tag">Cuda</span>
-              <span class="tag">OpenCv</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">CUDA</span>
+              <span class="tag">OpenCV</span>
               <span class="tag">CNN - VGG-19</span>
               <span class="tag">Image Processing</span>
             </div>
@@ -1086,9 +1025,9 @@
             <p></p>
             <div class="tags">
               <span class="tag">Python</span>
-              <span class="tag">Pytorch</span>
-              <span class="tag">Cuda</span>
-              <span class="tag">OpenCv</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">CUDA</span>
+              <span class="tag">OpenCV</span>
               <span class="tag">CNN - VGG-19</span>
               <span class="tag">Image Processing</span>
             </div>
@@ -1123,7 +1062,7 @@
                 >Link to the project</a
               >
             </p>
-            I contributed to the development of a Open-Source Python library
+            I contributed to the development of an open-source Python library
             that generates 1- and 2-electron integrals for molecular quantum
             chemistry simulations. This software allows the simulation of new
             molecules and provides data for machine learning applications.<br /><br />
@@ -1179,7 +1118,7 @@
 
             This project aimed to implement a segmentation pipeline to extract
             lesion areas from skin lesion images, using classical image
-            processing techniques. As part of Télécom Paris's Image Processing
+            processing techniques. As part of Telecom Paris's Image Processing
             course, the project successfully applied these tools to address a
             real-world medical challenge. The pipeline achieved impressive
             results, with a Dice coefficient exceeding 80%, demonstrating its
@@ -1189,7 +1128,7 @@
             <p></p>
             <div class="tags">
               <span class="tag">Python</span>
-              <span class="tag">Scikit-Image </span>
+              <span class="tag">Scikit-Image</span>
               <span class="tag">OpenCV</span>
               <span class="tag">Otsu</span>
               <span class="tag">Inpainting</span>
@@ -1263,10 +1202,10 @@
           Data streaming algorithms must address limited memory and real-time processing needs, especially in applications such as anomaly detection, fraud prevention, and network monitoring. Traditional methods struggle with these constraints due to their batch nature and the lack of labeled datasets.
         </p>
         <p>
-          In this project, we implement and evaluate the StreamRHF algorithm—an unsupervised, tree-based method for streaming anomaly detection—within the CapyMOA Python library. StreamRHF uses kurtosis-based splits to build Random Histogram Forests incrementally, enabling adaptation to concept drifts.
+          In this project, we implement and evaluate the StreamRHF algorithm, an unsupervised tree-based method for streaming anomaly detection, within the CapyMOA Python library. StreamRHF uses kurtosis-based splits to build Random Histogram Forests incrementally, enabling adaptation to concept drift.
         </p>
         <p>
-          We replicate and extend the original work by normalizing anomaly scores for full CapyMOA compatibility. Experimental results show StreamRHF achieves competitive or superior performance compared to state-of-the-art methods like HalfSpaceTrees and Online Isolation Forests.
+          We replicate and extend the original work by normalizing anomaly scores for full CapyMOA compatibility. Experimental results show that StreamRHF achieves competitive or superior performance compared with state-of-the-art methods such as HalfSpaceTrees and Online Isolation Forests.
         </p>
         <div class="tags">
           <span class="tag">Python</span>
@@ -1289,7 +1228,7 @@
   <div class="modal-background"></div>
   <div class="modal-card">
     <header class="modal-card-head">
-      <p class="modal-card-title">Reinforcement Learning Preference Optimization: A DPO review</p>
+      <p class="modal-card-title">Reinforcement Learning Preference Optimization: A DPO Review</p>
       <button class="delete" aria-label="close"></button>
     </header>
     <section class="modal-card-body">
@@ -1303,7 +1242,7 @@
           <a href="https://github.com/giovanni-br/DPO-Implementation" target="_blank">Link to the project</a>
         </p>
         <p>
-          Large-scale language models (LLMs) have demonstrated remarkable capabilities in capturing world knowledge and performing reasoning tasks. However, aligning these models with human expectations remains a major challenge due to their unsupervised training.
+          Large language models (LLMs) have demonstrated remarkable capabilities in capturing world knowledge and performing reasoning tasks. However, aligning these models with human expectations remains a major challenge because of their unsupervised pretraining.
         </p>
         <p>
           Reinforcement Learning from Human Feedback (RLHF) offers a framework to fine-tune these models using human preferences. But RLHF often involves training an unstable and complex reward model. This project explores Direct Preference Optimization (DPO), a simplified and stable alternative to traditional RLHF.
@@ -1349,10 +1288,10 @@
           This project re-implements the DPM-Solver-1/2/3 algorithms and dives into the mathematical foundations of diffusion probabilistic models. It explores the transformation of stochastic differential equations into a deterministic probability flow ODE.
         </p>
         <p>
-          We review the methods of the original paper "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps", deriving closed-form solutions using exponential integrators and provide step-by-step demonstrations of forward and reverse SDEs. The focus is on high-order solvers, the variation of constants method, and the role of the transformation function \( \lambda(t) = \log(\alpha(t)/\sigma(t)) \).
+          We review the methods from the original paper, "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps," deriving closed-form solutions with exponential integrators and providing step-by-step demonstrations of forward and reverse SDEs. The focus is on high-order solvers, the variation-of-constants method, and the role of the logarithmic signal-to-noise ratio used by the solver.
         </p>
         <p>
-          Also, a comparisson with the previous existent methods was performed based on the ideas of the paper.
+          We also compared the solver with existing methods using the evaluation approach described in the paper.
         </p>
         <div class="tags">
           <span class="tag">Python</span>
