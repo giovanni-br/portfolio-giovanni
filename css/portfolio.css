@@ -307,6 +307,19 @@ a {
   font-weight: 800;
   letter-spacing: 0.02em;
 }
+.research-service {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 1rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.research-service .section-label,
+.research-service p { margin: 0; }
+.research-service strong { color: var(--text); }
 
 /* Writing */
 .writing-intro {
@@ -433,6 +446,7 @@ a {
   .hero-visual { justify-self: start; width: min(82%, 310px); margin-left: 0.5rem; }
   .section { padding: 4.25rem 1.1rem; }
   .publication-item { grid-template-columns: 1fr; gap: 0.5rem; padding: 1.5rem; }
+  .research-service { align-items: flex-start; flex-direction: column; gap: 0.35rem; }
   .writing-intro { align-items: flex-start; flex-direction: column; }
   .medium-profile-button { width: 100%; }
   .writing-card {
