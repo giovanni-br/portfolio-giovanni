@@ -416,6 +416,32 @@ a {
 .modal-card-title { color: var(--ink); }
 .modal-card-body div.content { margin: 1.75rem 0 0; }
 
+/* Personal "About me" section */
+.personal-section { background: var(--surface-soft); }
+.personal-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+}
+.personal-photo { margin: 0; }
+.personal-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 55% 28%;
+  box-shadow: var(--shadow);
+}
+.personal-copy .title {
+  color: var(--text);
+  font-size: clamp(2.15rem, 4vw, 3.35rem);
+  font-weight: 900;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+.personal-copy p:not(.section-label) { color: #3f3f3f; font-size: clamp(1.05rem, 1.5vw, 1.2rem); line-height: 1.85; }
+
 @media screen and (max-width: 1023px) {
   .writing-card {
     grid-template-columns: 7rem minmax(0, 1fr);
@@ -439,7 +465,8 @@ a {
   .navbar-links a { flex: none; font-size: 0.68rem; }
   .navbar-links a:nth-child(3), .navbar-links a:nth-child(4) { display: none; }
   .navbar-links .nav-contact { padding: 0.48rem 0.75rem; }
-  .hero-grid, .about-grid { grid-template-columns: 1fr; }
+  .hero-grid, .about-grid, .personal-grid { grid-template-columns: 1fr; }
+  .personal-photo { width: min(100%, 360px); }
   .hero .hero-body { padding-top: 4rem; }
   .hero-grid { gap: 3.5rem; }
   .hero.is-primary .hero-copy .title { font-size: clamp(3.4rem, 17vw, 5rem); }
